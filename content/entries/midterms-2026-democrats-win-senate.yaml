@@ -3,15 +3,15 @@ title: Democrats win the Senate; Schumer says "I'll be reelected as majority lea
 date: 2026-11-04
 people: [chuck-schumer]
 category: party-and-primaries
-status: needs-review
-review_note: >
-  Alaska is a network projection until the state certifies its results on Nov. 25.
+status: verified
 summary: >
   Democrats won control of the Senate in the Nov. 3, 2026 midterms. CBS projected flips in Iowa, Kansas,
   North Carolina, Ohio, South Carolina and Texas, and TIME reported a win in Maine as well. Roll Call
   and The Hill put the incoming caucus at 54 to 56 seats with Alaska and Mississippi uncounted. On Nov. 11,
   AP called Mississippi for Scott Colom over Sen. Cindy Hyde-Smith, and on Nov. 17 CBS News projected
-  that Mary Peltola had beaten Sen. Dan Sullivan in Alaska, giving Democrats 56 seats to Republicans' 44. The day after the election Schumer said, "I'll be reelected as majority leader." Senate Democrats are
+  that Mary Peltola had beaten Sen. Dan Sullivan in Alaska, giving Democrats 56 seats to Republicans' 44. Alaska
+  certified Peltola's win on Nov. 23 with just over 50% of the first-choice vote, and Sullivan conceded the next day (Alaska Public
+  Media). The day after the election Schumer said, "I'll be reelected as majority leader." Senate Democrats are
   expected to pick their leader by secret ballot in December, with senators-elect voting.
 could_have: >
   Agree to an open, contested leadership election or a defined final term, as senators-elect, Sanders
@@ -21,7 +21,7 @@ context: >
   candidates Schumer recruited for putting red-state seats in play, and Sen. Ron Wyden said, "You can't
   argue with results" (AP). AP reported Schumer helped Colom raise money; Colom, asked about leadership
   before the call, said only that "too many of our leaders are from the same areas of the country" (Roll
-  Call). Several winners nonetheless ran saying they would not back him. Alaska certifies its results Nov. 25.
+  Call). Several winners nonetheless ran saying they would not back him.
   In the House, Democrats had won at least 258 seats to Republicans' 173 as of Nov. 22, with four races
   outstanding, the party's largest majority since 1992 (AP).
 statement: >
@@ -59,6 +59,18 @@ sources:
   outlet: CBS News
   url: https://www.cbsnews.com/news/alaska-2026-senate-sullivan-peltola/
   date: 2026-11-17
+  type: article
+- title: Alaska certifies midterm election, starting the clock for challenges and recounts
+  outlet: Alaska Public Media
+  url: >-
+    https://alaskapublic.org/news/politics/elections/2026-11-23/alaska-certifies-midterm-election-starting-the-clock-for-challenges-and-recounts
+  date: 2026-11-23
+  type: article
+- title: Sullivan, citing respect for the democratic process, concedes Alaska's U.S. Senate race
+  outlet: Alaska Public Media
+  url: >-
+    https://alaskapublic.org/news/politics/2026-11-24/sullivan-citing-respect-for-the-democratic-process-concedes-alaskas-u-s-senate-race
+  date: 2026-11-24
   type: article
 - title: Democrats clinch a historic House majority of at least 258 seats, the largest since 1992
   outlet: AP (via WTOP)
