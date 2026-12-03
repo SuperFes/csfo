@@ -3,9 +3,7 @@ title: Schumer allies discuss moving up the leadership vote
 date: 2026-11-14
 people: [chuck-schumer]
 category: party-and-primaries
-status: needs-review
-review_note: >
-  The caucus has signaled it will keep Dec. 1 but has not formally decided (Roll Call).
+status: verified
 summary: >
   Two days after Sen. Chris Van Hollen launched his challenge, Senate Democrats privately discussed holding
   the leadership election the week of Nov. 16, before the Thanksgiving recess, instead of Dec. 1. Party
@@ -30,7 +28,7 @@ context: >
   Kelly, a Schumer backer, endorsed voting as soon as that week: "Anything we can do now and move on to the
   next thing is probably a good idea" (The Hill). Senators leaving that day's caucus lunch said the topic
   did not come up, and Sen. Andy Kim said, "I think we should stick with the rules when it comes to the
-  caucus" (Roll Call).
+  caucus" (Roll Call). The vote went ahead as scheduled on Dec. 1, and Schumer won 38–12 (NBC News).
 sources:
 - title: "'A long conversation': Senate Democrats gird for protracted Schumer-Van Hollen fight"
   outlet: Politico (via Yahoo News)
@@ -76,4 +74,9 @@ sources:
   outlet: Roll Call
   url: https://www.rollcall.com/2026/11/17/senate-democrats-leadership-vote
   date: 2026-11-17
+  type: article
+- title: Senate Democrats re-elect Chuck Schumer as leader after blowout election wins
+  outlet: NBC News
+  url: https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891
+  date: 2026-12-01
   type: article

@@ -3,9 +3,7 @@ title: Van Hollen announces challenge to Schumer for majority leader
 date: 2026-11-12
 people: [chuck-schumer]
 category: party-and-primaries
-status: needs-review
-review_note: >
-  Still developing. Newsweek reports the leadership election is set for Dec. 1.
+status: verified
 summary: >
   On Nov. 12, 2026, Sen. Chris Van Hollen announced he will run for Senate majority leader, the first
   senator to formally challenge Schumer for the post. "In this election, the American people called for
@@ -52,6 +50,8 @@ context: >
   three more who say they won't vote for Schumer.
   The same day, Van Hollen told The Washington Sun that some senators won't back him publicly because of
   "an element of concern about political retaliation," and Sen. Chris Coons called his chances "remote."
+  On Dec. 1 the caucus reelected Schumer 38–12 by secret ballot, according to two sources in the room
+  (NBC News).
 statement: >
   "I welcome any discussion about the future of our caucus and the important work ahead. I'm proud of what
   we've accomplished together—55 seats and counting is an amazing result—and I have the votes to continue
@@ -184,4 +184,9 @@ sources:
   outlet: The Washington Sun
   url: https://www.washingtonsun.com/congress/van-hollen-schumer-leadership-race
   date: 2026-11-16
+  type: article
+- title: Senate Democrats re-elect Chuck Schumer as leader after blowout election wins
+  outlet: NBC News
+  url: https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891
+  date: 2026-12-01
   type: article

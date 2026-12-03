@@ -80,6 +80,19 @@ class RaceLoader
             }
         }
 
+        if (isset($data['result'])) {
+            $keys = array_column($data['candidates'], 'key');
+            if (! in_array($data['result']['winner'], $keys, true)) {
+                $problems[] = "result.winner: unknown candidate \"{$data['result']['winner']}\".";
+            }
+            if ($extra = array_diff(array_keys($data['result']['votes']), $keys)) {
+                $problems[] = 'result.votes: unknown candidate '.implode(', ', $extra).'.';
+            }
+            if ($data['result']['date'] < $data['election_date']) {
+                $problems[] = 'result.date: before the election date.';
+            }
+        }
+
         $names = array_column($data['commitments'] ?? [], 'name');
         if ($dupes = array_unique(array_diff_assoc($names, array_unique($names)))) {
             $problems[] = 'Listed more than once: '.implode(', ', $dupes);
@@ -235,8 +248,34 @@ class RaceLoader
             'unstated' => max(0, (int) $data['seats'] - $counted),
             'log' => $this->log($data['commitments'] ?? [], $labels),
             'silent' => $silent,
+            'result' => isset($data['result']) ? $this->normalizeResult($data['result'], $data['candidates']) : null,
             'related_entries' => array_values(array_unique($data['related_entries'] ?? [])),
             'sources' => $this->normalizeSources($data['sources']),
+        ];
+    }
+
+    /**
+     * Votes are listed in candidate order, so the page doesn't depend on YAML key order.
+     *
+     * @param  array<string, mixed>  $result
+     * @param  list<array{key: string, name: string}>  $candidates
+     * @return array<string, mixed>
+     */
+    private function normalizeResult(array $result, array $candidates): array
+    {
+        $votes = [];
+        foreach ($candidates as $c) {
+            if (isset($result['votes'][$c['key']])) {
+                $votes[] = ['key' => $c['key'], 'name' => trim($c['name']), 'count' => (int) $result['votes'][$c['key']]];
+            }
+        }
+
+        return [
+            'date' => $result['date'],
+            'winner' => $result['winner'],
+            'votes' => $votes,
+            'summary' => trim($result['summary']),
+            'sources' => $this->normalizeSources($result['sources']),
         ];
     }
 
@@ -289,6 +328,18 @@ class RaceLoader
             'electorate.*.party' => ['required', Rule::in(['D', 'I'])],
             'electorate.*.phone' => ['required', 'string', 'regex:/^\(\d{3}\) \d{3}-\d{4}$/'],
             'electorate.*.contact_url' => ['required', 'url:https'],
+            'result' => ['nullable', 'array'],
+            'result.date' => ['required_with:result', 'date_format:Y-m-d'],
+            'result.winner' => ['required_with:result', 'string'],
+            'result.votes' => ['required_with:result', 'array', 'min:1'],
+            'result.votes.*' => ['integer', 'min:0'],
+            'result.summary' => ['required_with:result', 'string'],
+            'result.sources' => ['required_with:result', 'array', 'min:1'],
+            'result.sources.*.title' => ['required', 'string'],
+            'result.sources.*.outlet' => ['required', 'string'],
+            'result.sources.*.url' => ['required', 'url:https,http'],
+            'result.sources.*.date' => ['nullable', 'date_format:Y-m-d'],
+            'result.sources.*.type' => ['required', Rule::enum(SourceType::class)],
             'related_entries' => ['nullable', 'array'],
             'related_entries.*' => ['string'],
             ...$this->sourceRules(),

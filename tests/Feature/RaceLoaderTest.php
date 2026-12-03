@@ -190,4 +190,58 @@ class RaceLoaderTest extends TestCase
         $this->writeRace('phone', ['electorate' => [['phone' => '555-1234'] + $this->voter('Bad Phone')]]);
         $this->assertNotEmpty($this->errorsFor('phone.yaml'));
     }
+
+    private function resultData(array $overrides = []): array
+    {
+        return array_replace([
+            'date' => '2026-12-01',
+            'winner' => 'schumer',
+            'votes' => ['van-hollen' => 12, 'schumer' => 38],
+            'summary' => 'Schumer won.',
+            'sources' => [['title' => 'Result', 'outlet' => 'Outlet', 'url' => 'https://example.com/result', 'date' => '2026-12-01', 'type' => 'article']],
+        ], $overrides);
+    }
+
+    public function test_result_is_optional(): void
+    {
+        $this->writeRace('leader');
+
+        $this->assertNull(app(RaceLoader::class)->load($this->contentDir.'/races')['leader']['result']);
+    }
+
+    public function test_result_lists_votes_in_candidate_order(): void
+    {
+        $this->writeRace('leader', ['result' => $this->resultData()]);
+
+        $result = app(RaceLoader::class)->load($this->contentDir.'/races')['leader']['result'];
+
+        $this->assertSame('schumer', $result['winner']);
+        $this->assertSame([
+            ['key' => 'schumer', 'name' => 'Schumer', 'count' => 38],
+            ['key' => 'van-hollen', 'name' => 'Van Hollen', 'count' => 12],
+        ], $result['votes']);
+        $this->assertSame('Outlet', $result['sources'][0]['outlet']);
+    }
+
+    public function test_result_must_name_known_candidates_and_follow_the_election(): void
+    {
+        $this->writeRace('leader', ['result' => $this->resultData([
+            'date' => '2026-11-30',
+            'winner' => 'nobody',
+            'votes' => ['schumer' => 38, 'duckworth' => 1],
+        ])]);
+
+        $errors = implode("\n", $this->errorsFor('leader.yaml'));
+
+        $this->assertStringContainsString('result.winner: unknown candidate "nobody"', $errors);
+        $this->assertStringContainsString('result.votes: unknown candidate duckworth', $errors);
+        $this->assertStringContainsString('result.date: before the election date', $errors);
+    }
+
+    public function test_result_requires_a_source(): void
+    {
+        $this->writeRace('leader', ['result' => $this->resultData(['sources' => []])]);
+
+        $this->assertNotEmpty($this->errorsFor('leader.yaml'));
+    }
 }

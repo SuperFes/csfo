@@ -3,9 +3,7 @@ title: Democrats won the Senate, and incoming senators say they won't back Schum
 date: 2026-11-05
 people: [chuck-schumer]
 category: party-and-primaries
-status: needs-review
-review_note: >
-  Still developing. TIME says Stratton sidestepped the question; Roll Call quotes her ruling out Schumer.
+status: verified
 summary: >
   Democrats won Senate control in the Nov. 3, 2026 midterms, and several senators-elect have said they
   will not support Schumer for majority leader. Sources agree on Adam Hamilton (Kan.), Troy Jackson (Maine)
@@ -27,7 +25,9 @@ context: >
   commit, while Roll Call and Al Jazeera quoted her calling for new leadership. On Nov. 13 she endorsed
   Van Hollen: "I believe @ChrisVanHollen is the leader and fighter we need to bring about real change"
   (ABC News). Allies, including Sen. Sheldon Whitehouse, credit his recruitment for putting red-state
-  seats in play; Sen. Mark Kelly and Sherrod Brown, elected in Ohio, back him.
+  seats in play; Sen. Mark Kelly and Sherrod Brown, elected in Ohio, back him. On Dec. 1 the caucus
+  reelected Schumer 38–12 by secret ballot; Hamilton, Jackson, El-Sayed, Stratton and Flanagan were among
+  the 11 Van Hollen voters NBC News reported had made their votes public.
 statement: >
   "I'll be re-elected as majority leader," Schumer said, arguing the election was "not about" him: "This
   is about the American people and what they want and what they need" (Al Jazeera, Nov. 5, 2026). He told
@@ -86,4 +86,9 @@ sources:
   outlet: ABC News
   url: https://abcnews.com/Politics/schumer-van-hollen-facing-off-senate-majority-leader/story?id=138111386
   date: 2026-11-13
+  type: article
+- title: Senate Democrats re-elect Chuck Schumer as leader after blowout election wins
+  outlet: NBC News
+  url: https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891
+  date: 2026-12-01
   type: article

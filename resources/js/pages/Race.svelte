@@ -51,7 +51,8 @@
 <SiteLayout>
     <article class="wrap">
         <p class="when">
-            Caucus vote <time datetime={race.election_date}>{formatDate(race.election_date)}</time>, by secret ballot.
+            {#if race.result}Caucus voted{:else}Caucus vote{/if}
+            <time datetime={race.election_date}>{formatDate(race.election_date)}</time>, by secret ballot.
             Updated <time datetime={race.updated}>{formatDate(race.updated)}</time>.
         </p>
         <h1>{race.title}</h1>
@@ -62,6 +63,27 @@
                 {race.review_note}
                 Know a better source? <a href={reportErrorUrl(race.title)} rel="noopener noreferrer">Send it in</a>.
             </p>
+        {/if}
+
+        {#if race.result}
+            <section class="result" aria-labelledby="result-heading">
+                <h2 id="result-heading">Result</h2>
+                <p class="tallies">
+                    {#each race.result.votes as v, i (v.key)}
+                        {#if i > 0}<span class="dash" aria-hidden="true">–</span>{/if}
+                        <span class="tally-item" class:won={v.key === race.result.winner}>
+                            <strong>{v.count}</strong>
+                            <span>{v.name}</span>
+                        </span>
+                    {/each}
+                </p>
+                <p>{race.result.summary}</p>
+                <p class="result-sources">
+                    {#each race.result.sources as source, i}
+                        {#if i > 0}; {/if}<a href={source.url} rel="noopener noreferrer">{source.outlet}</a>
+                    {/each}
+                </p>
+            </section>
         {/if}
 
         <p class="summary">{race.summary}</p>
@@ -87,7 +109,7 @@
             </figcaption>
         </figure>
 
-        {#if race.silent.length}
+        {#if race.silent.length && !race.result}
             <p class="act">
                 <strong>Is your senator on the fence?</strong>
                 Every sitting senator below has a phone number and contact form beside their name.
@@ -260,6 +282,65 @@
         line-height: 1.5;
     }
 
+    .result {
+        margin: 1.75rem 0 0;
+        padding: 1.25rem 1.375rem;
+        border-radius: 0.25rem;
+        background: var(--band);
+        color: var(--on-band);
+        font-family: var(--font-ui);
+        line-height: 1.5;
+    }
+
+    .result h2 {
+        margin: 0;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+    }
+
+    .result p {
+        margin: 0.75rem 0 0;
+    }
+
+    .result .tallies {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0 1rem;
+        margin-top: 0.25rem;
+        font-family: var(--font-display);
+    }
+
+    .tally-item {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 0.5rem;
+        font-size: 1.25rem;
+        font-weight: 600;
+    }
+
+    .tally-item strong {
+        font-size: clamp(3rem, 10vw, 4.5rem);
+        font-weight: 800;
+        line-height: 1;
+    }
+
+    .tally-item:not(.won) {
+        opacity: 0.75;
+    }
+
+    .dash {
+        font-size: clamp(2rem, 6vw, 3rem);
+        font-weight: 800;
+    }
+
+    .result-sources {
+        font-size: 0.9375rem;
+    }
+
+    .result a,
     .act a,
     .under-review a {
         color: inherit;

@@ -1,20 +1,44 @@
 slug: senate-leader-2026
 title: Senate Democratic leader race
 election_date: 2026-12-01
-updated: 2026-11-28
-status: needs-review
-review_note: >
-  Developing. Counts only on-the-record statements and will change before the vote. Some quotes are
-  fragments as the outlet published them, and TIME and Roll Call differ on Stratton.
-  Politico counted Alsobrooks for Schumer on Nov. 15, but on Nov. 16 she declined to take a side (The
-  Washington Sun).
+updated: 2026-12-02
+status: verified
 summary: >
-  Sen. Chris Van Hollen is challenging Chuck Schumer to lead Senate Democrats in the new majority. The caucus
-  votes by secret ballot on Dec. 1. Schumer backer Mark Kelly floated moving it earlier, but most senators
-  opposed that and the caucus has signaled it will keep the date (Roll Call). This page
-  lists every senator and senator-elect who has said publicly where they stand, with their own words and a
-  source for each. The same vote picks a whip to succeed the retiring Dick Durbin; Brian Schatz, a Schumer
-  backer whom Schumer endorsed for the job in August 2025, has no announced opponent (Punchbowl News).
+  Sen. Chris Van Hollen challenged Chuck Schumer to lead Senate Democrats in the new majority, in what Van
+  Hollen called the caucus's first leadership election since 1994 (Fox News). The caucus voted by secret
+  ballot on Dec. 1. This page lists every senator and senator-elect who said publicly where they stood, with
+  their own words and a source for each, including those who disclosed their vote afterward. The same
+  meeting chose Brian Schatz as whip to succeed the retiring Dick Durbin (NBC News).
+result:
+  date: 2026-12-01
+  winner: schumer
+  votes:
+    schumer: 38
+    van-hollen: 12
+  summary: >
+    Schumer won 38–12, according to two sources in the room who spoke to NBC News and three people familiar
+    with the outcome who spoke to the AP; the caucus didn't publish a count. NBC News reported that 11 of the
+    12 senators who voted for Van Hollen have made their votes public. Four senators did not vote, voted
+    "present" or voted for someone else (AP). Jon Ossoff said he abstained (NBC News), and Josh Turek said he
+    wrote in Tammy Duckworth (AP). Chris Murphy, recovering from a stroke, missed the vote, and Amy Klobuchar,
+    elected Minnesota's governor, did not take part (AP). Asked whether he had assured colleagues he would not
+    run for reelection in 2028, Schumer said, "None. No assurances" (NBC News).
+  sources:
+    - title: Senate Democrats re-elect Chuck Schumer as leader after blowout election wins
+      outlet: NBC News
+      url: https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891
+      date: 2026-12-01
+      type: article
+    - title: Schumer reelected as Democratic leader, defeating challenge from Van Hollen
+      outlet: AP (via NBC New York)
+      url: https://www.nbcnewyork.com/news/politics/schumer-van-hollen-senate-democrats-vote-majority-leader/6577743/
+      date: 2026-12-01
+      type: article
+    - title: Battle lines form among Senate Democrats after rare contested leadership vote
+      outlet: Fox News
+      url: https://www.foxnews.com/politics/battle-lines-form-among-senate-democrats-after-rare-contested-leadership-vote
+      date: 2026-12-01
+      type: article
 seats: 56
 needed: 29
 candidates:
@@ -550,27 +574,45 @@ commitments:
     state: KS
     party: D
     incoming: true
-    position: not-schumer
-    date: 2026-11-08
-    quote: I mean no disrespect for Chuck Schumer. I just really don't, and I've told him that as well.
+    position: van-hollen
+    date: 2026-12-01
+    quote: I voted to support new leadership in the Democratic caucus.
     source:
-      title: Kansas Senator-Elect Adam Hamilton Voices Concerns About Schumer As Majority Leader
-      outlet: HuffPost (via Yahoo News)
-      url: https://www.yahoo.com/news/politics/articles/kansas-senator-elect-adam-hamilton-023218788.html
-      date: 2026-11-09
+      title: Senate Democrats re-elect Chuck Schumer as leader after blowout election wins
+      outlet: NBC News
+      url: https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891
+      date: 2026-12-01
       type: article
+    previous:
+      - position: not-schumer
+        date: 2026-11-08
+        source:
+          title: Kansas Senator-Elect Adam Hamilton Voices Concerns About Schumer As Majority Leader
+          outlet: HuffPost (via Yahoo News)
+          url: https://www.yahoo.com/news/politics/articles/kansas-senator-elect-adam-hamilton-023218788.html
+          date: 2026-11-09
+          type: article
   - name: Juliana Stratton
     state: IL
     party: D
     incoming: true
-    position: not-schumer
-    date: 2026-11-05
+    position: van-hollen
+    date: 2026-12-01
     source:
-      title: Division among US Democrats over Schumer's leadership role
-      outlet: Al Jazeera
-      url: https://www.aljazeera.com/news/2026/11/5/division-among-us-democrats-over-schumers-leadership-role
-      date: 2026-11-05
+      title: Senate Democrats re-elect Chuck Schumer as leader after blowout election wins
+      outlet: NBC News
+      url: https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891
+      date: 2026-12-01
       type: article
+    previous:
+      - position: not-schumer
+        date: 2026-11-05
+        source:
+          title: Division among US Democrats over Schumer's leadership role
+          outlet: Al Jazeera
+          url: https://www.aljazeera.com/news/2026/11/5/division-among-us-democrats-over-schumers-leadership-role
+          date: 2026-11-05
+          type: article
   - name: Mark Warner
     state: VA
     party: D
@@ -635,16 +677,25 @@ commitments:
     state: MS
     party: D
     incoming: true
-    position: undecided
-    date: 2026-11-12
-    quote: I don't know my options. What are my options?
+    position: schumer
+    date: 2026-12-01
+    quote: After these discussions, I decided Senator Schumer is best positioned to help me get results for Mississippi.
     source:
-      title: Chris Van Hollen launches challenge against Chuck Schumer to lead Senate Democrats
-      outlet: CNN (via KESQ)
-      url: >-
-        https://kesq.com/news/national-politics/cnn-us-politics/2026/11/12/chris-van-hollen-launches-challenge-against-chuck-schumer-to-lead-senate-democrats/
-      date: 2026-11-12
+      title: Senate Democrats re-elect Chuck Schumer as leader after blowout election wins
+      outlet: NBC News
+      url: https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891
+      date: 2026-12-01
       type: article
+    previous:
+      - position: undecided
+        date: 2026-11-12
+        source:
+          title: Chris Van Hollen launches challenge against Chuck Schumer to lead Senate Democrats
+          outlet: CNN (via KESQ)
+          url: >-
+            https://kesq.com/news/national-politics/cnn-us-politics/2026/11/12/chris-van-hollen-launches-challenge-against-chuck-schumer-to-lead-senate-democrats/
+          date: 2026-11-12
+          type: article
   - name: Tim Kaine
     state: VA
     party: D
@@ -741,6 +792,28 @@ commitments:
       outlet: MS NOW
       url: https://www.ms.now/news/race-for-senate-majority-leader-is-only-getting-messier
       date: 2026-11-17
+      type: article
+  - name: Ed Markey
+    state: MA
+    party: D
+    position: van-hollen
+    date: 2026-12-01
+    source:
+      title: Schumer reelected as Democratic leader, defeating challenge from Van Hollen
+      outlet: AP (via NBC New York)
+      url: https://www.nbcnewyork.com/news/politics/schumer-van-hollen-senate-democrats-vote-majority-leader/6577743/
+      date: 2026-12-01
+      type: article
+  - name: Peter Welch
+    state: VT
+    party: D
+    position: van-hollen
+    date: 2026-12-01
+    source:
+      title: Schumer reelected as Democratic leader, defeating challenge from Van Hollen
+      outlet: AP (via NBC New York)
+      url: https://www.nbcnewyork.com/news/politics/schumer-van-hollen-senate-democrats-vote-majority-leader/6577743/
+      date: 2026-12-01
       type: article
 related_entries:
   - van-hollen-announces-leader-challenge
