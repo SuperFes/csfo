@@ -20,7 +20,14 @@ context: >
   Trump's illegal and senseless war in Iran" (Responsible Statecraft), and has made using the funding
   measure to end the war a centerpiece of his campaign (NBC News). On CNN on Nov. 15 he said Democrats must
   "use all our powers right now" to deny funding for the war; Punchbowl News reported Schumer does not
-  agree. Current government funding runs out Dec. 11.
+  agree. Current government funding runs out Dec. 11. On Dec. 1, hours after Schumer was reelected leader,
+  Sens. Tammy Duckworth, Tim Kaine and Jeff Merkley unveiled an amendment to the stopgap that would bar
+  funds for the use of force against Iran until Congress authorizes it, with exemptions if Iran attacks
+  U.S. personnel or facilities (Breaking Defense). Kaine proposed trading those limits for some of the
+  extra Pentagon money the administration wants, including for munitions, and said Schumer "has been
+  engaged in conversations around the amendment and how best to present it to the Democratic caucus"
+  (The Washington Sun). Schumer had not publicly endorsed it or said Democrats would withhold votes for the
+  stopgap without it.
 sources:
 - title: Democrats not yet unified for first big post-election Iran war test
   outlet: Responsible Statecraft
@@ -42,4 +49,14 @@ sources:
   outlet: Punchbowl News
   url: https://punchbowl.news/article/washington/senate-dems-return-leadership-brawl/
   date: 2026-11-16
+  type: article
+- title: Senate Democrats Float a Plan to Restrict — Not End — the Iran War
+  outlet: The Washington Sun
+  url: https://www.washingtonsun.com/congress/senate-democrats-plan-restrict-iran-war-government-funding
+  date: 2026-12-01
+  type: article
+- title: Senate Democrats propose adding Iran War funding restrictions to CR
+  outlet: Breaking Defense
+  url: https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/
+  date: 2026-12-01
   type: article
