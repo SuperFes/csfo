@@ -28,8 +28,11 @@ context: >
   to keep cleaner, cheaper energy off the grid" (Bloomberg). The bill also speeds approval of transmission
   lines and requires data-center developers to pay for the grid upgrades they need (Bloomberg). NRDC
   supports the transmission provisions, but its executive director, Christy Goldfuss, said, "The rest of
-  the bill rewrites bedrock environmental laws that have been in place for more than 55 years" (NPR). The
-  American Petroleum Institute called it a "historic turning point for America's energy future."
+  the bill rewrites bedrock environmental laws that have been in place for more than 55 years" (NPR). A
+  Rhodium Group analysis estimated the bill would cut household electricity bills by $50-78 a year by 2040
+  and lower emissions, but it did not model the permit-certainty provision; Goldfuss warned, "The danger
+  over the next two years is that we lock in a lot more fossil fuel development" (NPR). The American
+  Petroleum Institute called it a "historic turning point for America's energy future."
 sources:
 - title: Roll Call 332, on motion to concur in the Senate amendment to H.R. 2347
   outlet: Clerk of the U.S. House
@@ -56,3 +59,8 @@ sources:
   url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.htm
   date: 2026-11-19
   type: vote
+- title: Estimating the US Energy System Impacts of the Bipartisan American Affordability and Jobs Act
+  outlet: Rhodium Group
+  url: https://rhg.com/research/baaja-us-energy-system-impacts/
+  date: 2026-11-02
+  type: data
