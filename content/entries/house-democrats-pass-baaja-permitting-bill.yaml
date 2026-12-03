@@ -1,0 +1,58 @@
+slug: house-democrats-pass-baaja-permitting-bill
+title: 46 House Democrats help send Trump a permitting bill that weakens environmental laws
+date: 2026-12-01
+people: [haley-stevens]
+category: other
+status: verified
+summary: >
+  On Dec. 1, the House voted 249-176 to accept the Senate's version of the Bipartisan American Affordability
+  and Jobs Act (BAAJA), sending it to Trump, who has said he will sign it. Forty-six Democrats voted yes,
+  among them former Majority Leader Steny Hoyer, former Majority Whip Jim Clyburn and Haley Stevens; 165
+  voted no, including Hakeem Jeffries, Katherine Clark and Pete Aguilar (House Clerk). The bill shortens
+  environmental reviews and narrows what triggers a full review under the National Environmental Policy Act
+  (States Newsroom), limits states' power to use the Clean Water Act to block pipelines (Bloomberg), and
+  includes a "project certainty" provision that NPR said will make it harder for courts and future
+  administrations to change projects once they are approved, "even if they are thought to be illegal."
+could_have: >
+  Voted no with the 165 House Democrats who did, so the bill would wait for the Democratic Congress that
+  takes over in January, where it could get the further debate and negotiation a group of House climate Democrats
+  asked Speaker Mike Johnson for.
+context: >
+  The Senate passed the bill 62-33 on Nov. 19, with Schumer and 14 other Democratic-caucus senators voting
+  yes. The House vote was on the Senate amendment to H.R. 2347, the bill number the Senate used for BAAJA;
+  the Clerk's record still carries that bill's original title, the Survivor Justice Tax Prevention Act. The
+  day before the vote, Jeffries said "the overwhelming majority of House Democrats have real concerns with
+  the legislation" (NPR). Natural Resources ranking member Jared Huffman urged a no vote, calling it a
+  "sweeping rewrite of our country's most fundamental, foundational environmental laws" (States Newsroom).
+  Rep. Kathy Castor, who voted yes, said, "There are too many barriers that utilities have built over time
+  to keep cleaner, cheaper energy off the grid" (Bloomberg). The bill also speeds approval of transmission
+  lines and requires data-center developers to pay for the grid upgrades they need (Bloomberg). NRDC
+  supports the transmission provisions, but its executive director, Christy Goldfuss, said, "The rest of
+  the bill rewrites bedrock environmental laws that have been in place for more than 55 years" (NPR). The
+  American Petroleum Institute called it a "historic turning point for America's energy future."
+sources:
+- title: Roll Call 332, on motion to concur in the Senate amendment to H.R. 2347
+  outlet: Clerk of the U.S. House
+  url: https://clerk.house.gov/evs/2026/roll332.xml
+  date: 2026-12-01
+  type: vote
+- title: House sends sweeping permitting bill that's split environmentalists to Trump's desk
+  outlet: NPR (via OPB)
+  url: https://www.opb.org/article/2026/12/02/house-passes-baaja-permitting-reform-bill/
+  date: 2026-12-02
+  type: article
+- title: U.S. House clears bill to streamline federal environmental permitting
+  outlet: States Newsroom (via Magnolia Reporter)
+  url: https://www.magnoliareporter.com/news_and_business/regional_news/article_cf64007d-350d-4edd-9ff5-9ae5246f0ec9.html
+  date: 2026-12-02
+  type: article
+- title: House Passes Landmark Permitting Bill, Sending It to Trump
+  outlet: Bloomberg (via Energy Connects)
+  url: https://www.energyconnects.com/news/renewables/2026/december/house-passes-landmark-permitting-bill-sending-it-to-trump/
+  date: 2026-12-02
+  type: article
+- title: Senate Roll Call Vote 270, passage of H.R. 2347 as amended
+  outlet: senate.gov
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.htm
+  date: 2026-11-19
+  type: vote

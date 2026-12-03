@@ -23,7 +23,7 @@ context: >
   Hickenlooper, King, Klobuchar, Peters, Reed, Rosen, Schatz, Schumer, Slotkin, Warner and Whitehouse, a lead
   sponsor alongside Mike Lee (R-Utah). Republicans Hawley and Rounds voted no. The American Petroleum
   Institute and the White House back the bill, and some green groups supported its transmission provisions.
-  It still needs to pass the House. Friends of the Earth president Erich Pica said, "It's unconscionable that
+  The House passed it Dec. 1, 249-176, with 46 Democrats voting yes, sending it to Trump (House Clerk). Friends of the Earth president Erich Pica said, "It's unconscionable that
   Democrats helped them do it."
 sources:
 - title: Senate Roll Call Vote 257, cloture on the motion to proceed to H.R. 2347
@@ -55,3 +55,8 @@ sources:
   url: https://x.com/SenatorAndyKim/status/2123620420557619217
   date: 2026-11-19
   type: primary
+- title: Roll Call 332, on motion to concur in the Senate amendment to H.R. 2347
+  outlet: Clerk of the U.S. House
+  url: https://clerk.house.gov/evs/2026/roll332.xml
+  date: 2026-12-01
+  type: vote
