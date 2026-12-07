@@ -8,8 +8,8 @@ review_note: >
   Both head-to-head polls are from 2025 and from a progressive firm or an advocacy group's pollster. Ocasio-Cortez has not said whether she will run.
 summary: >
   A Data for Progress poll of 767 likely New York Democratic primary voters (March 26-31, 2025) found
-  Rep. Alexandria Ocasio-Cortez leading Schumer 55% to 36% in a hypothetical 2028 Senate primary. Schumer
-  is up for reelection in 2028. On Nov. 10, 2026, Ocasio-Cortez declined to say whether she backs Schumer
+  Rep. Alexandria Ocasio-Cortez leading Schumer 55% to 36% in a hypothetical 2028 Senate primary. Schumer's
+  term ends in January 2029; on Dec. 6, 2026, he announced he will not seek reelection (CBS News). On Nov. 10, 2026, Ocasio-Cortez declined to say whether she backs Schumer
   for leader ("that's up to their decision") and declined to discuss a 2028 primary.
 could_have: >
   Clarify whether he will seek another Senate term, which would shape both the 2028 race and the leadership
@@ -20,9 +20,21 @@ context: >
   A Honan Strategy Group poll for the Jewish Voters Action Network (May 15-18, 2025) found her leading
   Schumer 54% to 33% among likely Democratic voters in New York City (Newsweek). An Education Reform Now
   Advocacy poll of 505 New Yorkers (Aug. 19-21, 2026) found Schumer viewed favorably by 39% and
-  unfavorably by 52%, against 47% and 39% for Ocasio-Cortez (Newsweek).
+  unfavorably by 52%, against 47% and 39% for Ocasio-Cortez (Newsweek). After Schumer's announcement, Sen.
+  Chris Van Hollen said on NBC's "Meet the Press" that he would like to see Ocasio-Cortez run for the seat
+  (CNBC).
 statement: null
 sources:
+- title: "Schumer on 2028 retirement: \"This is where I pass the baton\""
+  outlet: CBS News (via Yahoo News)
+  url: https://www.yahoo.com/news/politics/articles/chuck-schumer-not-run-reelection-114219411.html
+  date: 2026-12-06
+  type: article
+- title: Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms
+  outlet: CNBC
+  url: https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html
+  date: 2026-12-06
+  type: article
 - title: >-
     Alexandria Ocasio-Cortez Leads Chuck Schumer in Hypothetical 2028 Matchup by 19 Points
   outlet: Data for Progress

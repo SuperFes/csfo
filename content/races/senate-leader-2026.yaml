@@ -1,7 +1,7 @@
 slug: senate-leader-2026
 title: Senate Democratic leader race
 election_date: 2026-12-01
-updated: 2026-12-02
+updated: 2026-12-07
 status: verified
 summary: >
   Sen. Chris Van Hollen challenged Chuck Schumer to lead Senate Democrats in the new majority, in what Van
@@ -22,7 +22,9 @@ result:
     "present" or voted for someone else (AP). Jon Ossoff said he abstained (NBC News), and Josh Turek said he
     wrote in Tammy Duckworth (AP). Chris Murphy, recovering from a stroke, missed the vote, and Amy Klobuchar,
     elected Minnesota's governor, did not take part (AP). Asked whether he had assured colleagues he would not
-    run for reelection in 2028, Schumer said, "None. No assurances" (NBC News).
+    run for reelection in 2028, Schumer said, "None. No assurances" (NBC News). Five days later, on Dec. 6,
+    he announced he will not seek reelection in 2028; he will lead the caucus through the end of his term in
+    January 2029 (CBS News).
   sources:
     - title: Senate Democrats re-elect Chuck Schumer as leader after blowout election wins
       outlet: NBC News
@@ -33,6 +35,11 @@ result:
       outlet: AP (via NBC New York)
       url: https://www.nbcnewyork.com/news/politics/schumer-van-hollen-senate-democrats-vote-majority-leader/6577743/
       date: 2026-12-01
+      type: article
+    - title: "Schumer on 2028 retirement: \"This is where I pass the baton\""
+      outlet: CBS News (via Yahoo News)
+      url: https://www.yahoo.com/news/politics/articles/chuck-schumer-not-run-reelection-114219411.html
+      date: 2026-12-06
       type: article
     - title: Battle lines form among Senate Democrats after rare contested leadership vote
       outlet: Fox News

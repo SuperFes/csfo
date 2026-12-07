@@ -16,7 +16,11 @@ could_have: >
   The leaders could have stayed out of contested primaries in New York and left the choice to Democratic
   voters, rather than putting the House leadership behind incumbents those voters rejected.
 context: >
-  Party leaders commonly back incumbents in primaries. Gov. Kathy Hochul also endorsed Goldman.
+  Party leaders commonly back incumbents in primaries. Gov. Kathy Hochul also endorsed Goldman. A super PAC,
+  Progressive Unity Fund, spent $1,875,000 supporting Espaillat and did not report its donors until nearly a
+  month after the primary; its largest donor, at $1.45 million, was Next NY Inc., a 501(c)(4) that has not
+  disclosed its own funders (Campaign Legal Center). That spending was by an outside group, not by the
+  House leaders.
 sources:
 - title: Democratic leadership endorses Goldman in competitive primary
   outlet: Punchbowl News
@@ -41,3 +45,8 @@ sources:
   url: https://news.ballotpedia.org/2026/06/24/brad-lander-d-defeated-incumbent-daniel-goldman-d-in-the-democratic-primary-for-new-yorks-10th-congressional-district/
   date: 2026-06-24
   type: article
+- title: Pop-Up Super PACs in the 2026 Election
+  outlet: Campaign Legal Center
+  url: https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20(2026.12.02).pdf
+  date: 2026-12-02
+  type: data

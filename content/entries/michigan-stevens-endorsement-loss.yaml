@@ -18,7 +18,9 @@ context: >
   The primary was very close, and Stevens won more than 60% of the vote in Detroit. Disclosed outside
   spending for Stevens included more than $30 million from the American Israel Public Affairs Committee,
   which AP called the group's largest investment ever in a single race. That spending was by an outside
-  group, not by Schumer or the DSCC. El-Sayed has said he will back Sen. Chris Van Hollen, not Schumer,
+  group, not by Schumer or the DSCC. Another pro-Stevens group, Fight for Michigan PAC, formed July 17 and
+  spent more than $1 million; its October report, filed after the primary, showed it was entirely funded by
+  the dark money group American Center, whose own donors are not disclosed (Campaign Legal Center). El-Sayed has said he will back Sen. Chris Van Hollen, not Schumer,
   for leader. Democratic strategist Lis Smith said after the race that party leaders "value seniority
   over talent."
 statement: >
@@ -84,3 +86,8 @@ sources:
     https://www.pbs.org/newshour/politics/chuck-schumer-has-broad-support-from-his-caucus-but-the-midterms-could-decide-his-future-as-leader
   date: 2026-10-12
   type: article
+- title: Pop-Up Super PACs in the 2026 Election
+  outlet: Campaign Legal Center
+  url: https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20(2026.12.02).pdf
+  date: 2026-12-02
+  type: data
