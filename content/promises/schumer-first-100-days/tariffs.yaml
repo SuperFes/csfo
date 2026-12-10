@@ -1,0 +1,21 @@
+slug: tariffs
+order: 3
+title: End Trump's tariffs
+status: verified
+quote: >
+  We will also fight to slash costs on the everyday items that Trump's tariffs hammered. We will give them the
+  chance to do the right thing and end these reckless tariffs and put money back in your pocket.
+benchmarks:
+  - test: A measure ending the tariffs gets a Senate floor vote by April 12, 2027.
+    basis: His words, "We will give them the chance to do the right thing and end these reckless tariffs."
+    result: pending
+  - test: The measure ends the tariffs rather than carving out a few products.
+    basis: His words, "end these reckless tariffs." The speech does not say which tariffs or which bill, so the tracker will record exactly what the measure covers.
+    result: pending
+events: []
+sources:
+  - title: Leader Schumer Floor Remarks Laying Out Senate Democrats' Sweeping Vision For The 120th Congress
+    outlet: Senate Democrats
+    url: https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-floor-remarks-laying-out-senate-democrats-sweeping-vision-for-the-120th-congress
+    date: 2026-12-07
+    type: primary

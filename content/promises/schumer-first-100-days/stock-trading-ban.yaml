@@ -1,0 +1,56 @@
+slug: stock-trading-ban
+order: 5
+title: Ban stock trading by Congress and the president
+status: verified
+quote: >
+  And we will fight to end the self-dealing that has plagued our politics for too long, by banning members of
+  Congress and the president from trading stocks.
+benchmarks:
+  - test: A stock-trading ban gets a Senate floor vote by April 12, 2027.
+    basis: >-
+      His words: "We can put this legislation on the floor quickly as a downpayment to show Americans we're listening."
+    result: pending
+  - test: The ban covers members of Congress.
+    basis: His words, "banning members of Congress."
+    result: pending
+  - test: The ban covers the president.
+    basis: His words, "and the president."
+    result: pending
+  - test: The ban requires officials to sell the stocks they already own, not just stop buying new ones.
+    basis: >-
+      Not in his speech. House Democrats set this bar when they voted against the Dec. 9, 2026 House bill, which let
+      officials keep their holdings. Rep. Joe Morelle said, "In January, we will do a true divestiture by all senior
+      government officials" (AP).
+    result: pending
+events:
+  - date: 2026-12-09
+    kind: related
+    title: House passes the Republican Stop Insider Trading Act, 296-126
+    detail: >
+      Rep. Bryan Steil's bill bars members of Congress, the president, the vice president and Supreme Court justices
+      from buying individual stocks, but lets them keep what they own and sell it with advance public notice. It
+      passed under suspension of the rules. 125 Democrats voted no (Washington Times). Rep. Joe Morelle said
+      Democrats would pass "a true divestiture by all senior government officials" in January (AP). It was unclear
+      whether the Senate would take it up before the Congress ends (AP).
+    sources:
+      - title: House passes bill to curb stock trading by government officials
+        outlet: Associated Press (via Spectrum News)
+        url: https://spectrumlocalnews.com/us/snplus/politics/2026/12/10/house-vote-stock-trading-officials
+        date: 2026-12-09
+        type: article
+      - title: House approves ban on stock trading for leaders in all three branches of federal government
+        outlet: The Washington Times
+        url: https://www.washingtontimes.com/news/2026/dec/9/house-approves-ban-stock-trading-leaders-three-branches-federal/
+        date: 2026-12-09
+        type: article
+sources:
+  - title: Leader Schumer Floor Remarks Laying Out Senate Democrats' Sweeping Vision For The 120th Congress
+    outlet: Senate Democrats
+    url: https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-floor-remarks-laying-out-senate-democrats-sweeping-vision-for-the-120th-congress
+    date: 2026-12-07
+    type: primary
+  - title: House passes bill to curb stock trading by government officials
+    outlet: Associated Press (via Spectrum News)
+    url: https://spectrumlocalnews.com/us/snplus/politics/2026/12/10/house-vote-stock-trading-officials
+    date: 2026-12-09
+    type: article

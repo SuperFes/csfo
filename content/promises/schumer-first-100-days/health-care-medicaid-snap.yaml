@@ -1,0 +1,24 @@
+slug: health-care-medicaid-snap
+order: 2
+title: Restore ACA, Medicaid and SNAP coverage
+status: verified
+quote: >
+  We will fight to lower health care costs by restoring the Affordable Care Act and the Medicaid and SNAP coverage
+  Trump stripped from millions of Americans. We will put bills on the Senate floor to restore these programs.
+benchmarks:
+  - test: A bill restoring Affordable Care Act coverage gets a Senate floor vote by April 12, 2027.
+    basis: His words, "We will put bills on the Senate floor to restore these programs."
+    result: pending
+  - test: A bill restoring the Medicaid coverage gets a Senate floor vote by April 12, 2027.
+    basis: His words, "We will put bills on the Senate floor to restore these programs."
+    result: pending
+  - test: A bill restoring the SNAP benefits gets a Senate floor vote by April 12, 2027.
+    basis: His words, "We will put bills on the Senate floor to restore these programs."
+    result: pending
+events: []
+sources:
+  - title: Leader Schumer Floor Remarks Laying Out Senate Democrats' Sweeping Vision For The 120th Congress
+    outlet: Senate Democrats
+    url: https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-floor-remarks-laying-out-senate-democrats-sweeping-vision-for-the-120th-congress
+    date: 2026-12-07
+    type: primary

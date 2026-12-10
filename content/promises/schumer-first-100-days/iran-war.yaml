@@ -1,0 +1,29 @@
+slug: iran-war
+order: 4
+title: End the Iran war
+status: verified
+quote: >
+  We're also going to fight to lower gas and diesel prices by ending Trump's Iran debacle. Congress has the power to
+  end Trump's blunder in Iran. Starting on January 3, we will use it.
+benchmarks:
+  - test: A binding measure on the Iran war gets a Senate floor vote by April 12, 2027.
+    basis: His words, "Congress has the power to end Trump's blunder in Iran. Starting on January 3, we will use it."
+    result: pending
+  - test: The measure would end the war, not only limit it.
+    basis: >-
+      His words, "ending Trump's Iran debacle." In December 2026, Senate Democrats negotiated language barring new
+      offensive strikes that would still allow defensive strikes and protection of shipping in the Strait of Hormuz
+      (The Hill). The tracker will record whether a measure cuts off funding for the war or only restricts new strikes.
+    result: pending
+events: []
+sources:
+  - title: Leader Schumer Floor Remarks Laying Out Senate Democrats' Sweeping Vision For The 120th Congress
+    outlet: Senate Democrats
+    url: https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-floor-remarks-laying-out-senate-democrats-sweeping-vision-for-the-120th-congress
+    date: 2026-12-07
+    type: primary
+  - title: Senate zeroes in on deal to prevent shutdown, limit Iran war
+    outlet: The Hill (via Yahoo News)
+    url: https://www.yahoo.com/news/articles/senate-zeroes-deal-prevent-shutdown-110000525.html
+    date: 2026-12-09
+    type: article

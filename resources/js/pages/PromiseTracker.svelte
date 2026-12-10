@@ -198,7 +198,7 @@
                                         {#if e.detail}<p class="event-detail">{e.detail}</p>{/if}
                                         <p class="event-sources">
                                             {#each e.sources as s, k}
-                                                {#if k > 0}; {/if}<a href={s.url} rel="noopener noreferrer">{s.outlet}</a>
+                                                {#if k > 0}{'; '}{/if}<a href={s.url} rel="noopener noreferrer">{s.outlet}</a>
                                             {/each}
                                         </p>
                                     </li>
