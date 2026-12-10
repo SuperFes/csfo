@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Content\MemberCatalog;
 use App\Content\PolicyCatalog;
+use App\Content\PromiseCatalog;
 use App\Content\RaceCatalog;
 use App\Models\Entry;
 use Illuminate\Http\Response;
@@ -23,12 +24,13 @@ class FeedController extends Controller
             ->header('Content-Type', 'application/rss+xml; charset=UTF-8');
     }
 
-    public function sitemap(PolicyCatalog $policies, MemberCatalog $members, RaceCatalog $races): Response
+    public function sitemap(PolicyCatalog $policies, MemberCatalog $members, RaceCatalog $races, PromiseCatalog $promises): Response
     {
         $urls = [
             ['loc' => route('home'), 'lastmod' => Entry::published()->max('updated_at')],
             ['loc' => route('policies.index'), 'lastmod' => null],
             ['loc' => route('members.index'), 'lastmod' => null],
+            ['loc' => route('promises.index'), 'lastmod' => null],
         ];
 
         foreach (Entry::published()->orderByDesc('date')->get(['slug', 'updated_at']) as $entry) {
@@ -45,6 +47,10 @@ class FeedController extends Controller
 
         foreach ($races->all() as $slug => $race) {
             $urls[] = ['loc' => route('races.show', $slug), 'lastmod' => $race['updated']];
+        }
+
+        foreach (array_keys($promises->all()) as $slug) {
+            $urls[] = ['loc' => route('promises.show', $slug), 'lastmod' => null];
         }
 
         return response()

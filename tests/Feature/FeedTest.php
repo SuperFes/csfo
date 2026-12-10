@@ -60,6 +60,7 @@ class FeedTest extends TestCase
         $this->writePolicy('wages');
         $this->writeMember('chuck-schumer');
         $this->writeRace('senate-leader-2026');
+        $this->writeTracker('first-100-days');
 
         $response = $this->get('/sitemap.xml')->assertOk();
 
@@ -69,7 +70,7 @@ class FeedTest extends TestCase
             $locs[] = (string) $url->loc;
         }
 
-        foreach (['/', '/policies', '/money', '/entries/an-entry', '/policies/wages', '/money/chuck-schumer', '/races/senate-leader-2026'] as $path) {
+        foreach (['/', '/policies', '/money', '/entries/an-entry', '/policies/wages', '/money/chuck-schumer', '/races/senate-leader-2026', '/promises', '/promises/first-100-days'] as $path) {
             $this->assertContains(url($path), $locs);
         }
     }
