@@ -16,7 +16,12 @@ could_have: >
   a year-end must-pass bill as the former members requested.
 context: >
   The bill needed 60 votes and Republican leadership was not backing it; Roll Call wrote that lack of
-  leadership buy-in had repeatedly grounded the effort. The House had also not acted.
+  leadership buy-in had repeatedly grounded the effort. The House had also not acted. On Dec. 7, 2026,
+  ahead of Democrats' new Senate majority, Schumer listed banning members of Congress and the president from
+  trading individual stocks among his first-100-days "down payment bills" (NBC News). On Dec. 9, the House
+  passed Rep. Bryan Steil's Stop Insider Trading Act 296-126 under suspension; Democrats who opposed it said
+  it let officials keep existing holdings, and Rep. Joe Morelle said, "In January, we will do a true
+  divestiture by all senior government officials" (AP).
 statement: >
   Roll Call reported that Schumer endorsed the idea in 2022 "but has said little publicly on the subject
   since"; his office did not respond to requests for comment on the markup or the floor-vote letter.
@@ -45,3 +50,13 @@ sources:
   url: https://www.congress.gov/bill/118th-congress/senate-bill/1171
   date: 2024-12-19
   type: bill
+- title: Chuck Schumer lays out legislative agenda for Senate Democrats
+  outlet: NBC News
+  url: https://www.nbcnews.com/politics/congress/chuck-schumer-lays-legislative-agenda-ahead-democratic-control-senate-rcna613427
+  date: 2026-12-07
+  type: article
+- title: House passes bill to curb stock trading by government officials
+  outlet: Associated Press (via Spectrum News)
+  url: https://spectrumlocalnews.com/us/snplus/politics/2026/12/10/house-vote-stock-trading-officials
+  date: 2026-12-09
+  type: article
