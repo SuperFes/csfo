@@ -17,6 +17,8 @@ return [
 
     'races_path' => env('CSFO_RACES_PATH', base_path('content/races')),
 
+    'promises_path' => env('CSFO_PROMISES_PATH', base_path('content/promises')),
+
     'highlights_path' => env('CSFO_HIGHLIGHTS_PATH', base_path('content/highlights.yaml')),
 
     // Publish needs-review entries, labeled with their review note.

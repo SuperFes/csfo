@@ -133,6 +133,16 @@ class ContentSyncTest extends TestCase
             ->assertFailed();
     }
 
+    public function test_command_rejects_tracker_people_without_member_files(): void
+    {
+        $this->writeMember('chuck-schumer');
+        $this->writeTracker('first-100-days', ['people' => ['nobody-here']]);
+
+        $this->artisan('content:sync --check')
+            ->expectsOutputToContain('first-100-days.yaml: Unknown people: nobody-here')
+            ->assertFailed();
+    }
+
     public function test_people_are_stored_without_duplicates(): void
     {
         $this->writeEntry('one', ['people' => ['chuck-schumer', 'dick-durbin', 'chuck-schumer']]);

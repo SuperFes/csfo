@@ -7,6 +7,7 @@ use App\Content\HighlightsLoader;
 use App\Content\InvalidContentException;
 use App\Content\MemberLoader;
 use App\Content\PolicyLoader;
+use App\Content\PromiseLoader;
 use App\Content\RaceLoader;
 use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
@@ -17,7 +18,7 @@ use Spatie\ResponseCache\Facades\ResponseCache;
 #[Description('Validate all content and sync entries into the database')]
 class SyncContent extends Command
 {
-    public function handle(ContentSync $sync, HighlightsLoader $highlights, PolicyLoader $policies, MemberLoader $members, RaceLoader $races): int
+    public function handle(ContentSync $sync, HighlightsLoader $highlights, PolicyLoader $policies, MemberLoader $members, RaceLoader $races, PromiseLoader $promises): int
     {
         $path = config('csfo.content_path');
 
@@ -29,6 +30,8 @@ class SyncContent extends Command
             $sync->checkPeople($entries, $memberSlugs);
             $memberCount = count($memberSlugs);
             $raceCount = count($races->load(config('csfo.races_path'), array_keys($entries)));
+            $trackers = $promises->load(config('csfo.promises_path'), array_keys($entries));
+            $sync->checkPeople($trackers, $memberSlugs);
 
             if ($this->option('check')) {
                 $count = count($entries);
@@ -36,6 +39,7 @@ class SyncContent extends Command
                 $this->info(count($policySlugs).' policies valid.');
                 $this->info("{$memberCount} members valid.");
                 $this->info("{$raceCount} races valid.");
+                $this->info(count($trackers).' promise trackers valid.');
 
                 return self::SUCCESS;
             }

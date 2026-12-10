@@ -15,11 +15,13 @@ trait WritesContentFixtures
         File::ensureDirectoryExists($this->contentDir.'/policies');
         File::ensureDirectoryExists($this->contentDir.'/members');
         File::ensureDirectoryExists($this->contentDir.'/races');
+        File::ensureDirectoryExists($this->contentDir.'/promises');
         config([
             'csfo.content_path' => $this->contentDir,
             'csfo.policies_path' => $this->contentDir.'/policies',
             'csfo.members_path' => $this->contentDir.'/members',
             'csfo.races_path' => $this->contentDir.'/races',
+            'csfo.promises_path' => $this->contentDir.'/promises',
             'csfo.highlights_path' => $this->contentDir.'/highlights.yaml',
         ]);
     }
@@ -195,6 +197,74 @@ trait WritesContentFixtures
             'position' => 'van-hollen',
             'date' => '2026-11-12',
             'source' => ['title' => 'Statement', 'outlet' => 'X', 'url' => 'https://example.com/post', 'date' => '2026-11-12', 'type' => 'primary'],
+        ], $overrides);
+    }
+
+    /**
+     * @param  array<string, mixed>  $overrides
+     */
+    protected function writeTracker(string $slug, array $overrides = []): string
+    {
+        $data = array_replace([
+            'slug' => $slug,
+            'title' => 'First 100 days',
+            'tagline' => 'Five promises, one deadline.',
+            'people' => ['chuck-schumer'],
+            'status' => 'verified',
+            'made_on' => '2026-12-07',
+            'starts' => '2027-01-03',
+            'deadline' => '2027-04-12',
+            'summary' => 'What he promised.',
+            'measure' => 'We will put bills on the Senate floor.',
+            'related_entries' => [],
+            'sources' => [['title' => 'Floor remarks', 'outlet' => 'Senate Democrats', 'url' => 'https://example.com/remarks', 'date' => '2026-12-07', 'type' => 'primary']],
+        ], $overrides);
+
+        File::ensureDirectoryExists("{$this->contentDir}/promises/{$slug}");
+        $path = "{$this->contentDir}/promises/{$slug}.yaml";
+        File::put($path, Yaml::dump($data, 6));
+
+        return $path;
+    }
+
+    /**
+     * @param  array<string, mixed>  $overrides
+     */
+    protected function writePromise(string $tracker, string $slug, array $overrides = []): string
+    {
+        if (($overrides['status'] ?? null) === 'needs-review') {
+            $overrides += ['review_note' => 'Waiting on a second source.'];
+        }
+
+        $data = array_replace([
+            'slug' => $slug,
+            'order' => 1,
+            'title' => 'Ban stock trading',
+            'status' => 'verified',
+            'quote' => 'banning members of Congress and the president from trading stocks',
+            'benchmarks' => [['test' => 'Covers the president', 'basis' => 'His words.', 'result' => 'pending']],
+            'events' => [],
+            'sources' => [['title' => 'Floor remarks', 'outlet' => 'Senate Democrats', 'url' => 'https://example.com/remarks', 'date' => '2026-12-07', 'type' => 'primary']],
+        ], $overrides);
+
+        File::ensureDirectoryExists("{$this->contentDir}/promises/{$tracker}");
+        $path = "{$this->contentDir}/promises/{$tracker}/{$slug}.yaml";
+        File::put($path, Yaml::dump($data, 6));
+
+        return $path;
+    }
+
+    /**
+     * @param  array<string, mixed>  $overrides
+     * @return array<string, mixed>
+     */
+    protected function promiseEvent(array $overrides = []): array
+    {
+        return array_replace([
+            'date' => '2027-01-10',
+            'kind' => 'introduced',
+            'title' => 'Bill introduced',
+            'sources' => [['title' => 'Bill', 'outlet' => 'Congress.gov', 'url' => 'https://example.com/bill', 'date' => '2027-01-10', 'type' => 'bill']],
         ], $overrides);
     }
 }
