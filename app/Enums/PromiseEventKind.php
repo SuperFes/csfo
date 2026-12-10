@@ -5,6 +5,7 @@ namespace App\Enums;
 enum PromiseEventKind: string
 {
     case Statement = 'statement';
+    case Related = 'related';
     case Introduced = 'introduced';
     case Committee = 'committee';
     case FloorVote = 'floor-vote';
@@ -17,6 +18,7 @@ enum PromiseEventKind: string
     {
         return match ($this) {
             self::Statement => 'Statement',
+            self::Related => 'Related action',
             self::Introduced => 'Bill introduced',
             self::Committee => 'Committee action',
             self::FloorVote => 'Senate floor vote',

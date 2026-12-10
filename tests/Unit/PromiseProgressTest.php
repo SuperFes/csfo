@@ -96,6 +96,16 @@ class PromiseProgressTest extends TestCase
         $this->assertSame('2027-02-01', $p['steps'][3]['date']);
     }
 
+    public function test_related_actions_reach_no_step(): void
+    {
+        $p = PromiseProgress::annotate($this->tracker([$this->promise([
+            $this->event('2027-02-01', 'related'),
+        ])]))['promises'][0];
+
+        $this->assertSame([null, null, null, null, null], array_column($p['steps'], 'date'));
+        $this->assertCount(1, $p['periods'][0]['events']);
+    }
+
     public function test_outcome_step_takes_the_label_of_what_happened(): void
     {
         $p = PromiseProgress::annotate($this->tracker([$this->promise([
