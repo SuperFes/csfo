@@ -3,9 +3,7 @@ title: Schumer won't commit to using the funding bill to end the Iran war
 date: 2026-11-12
 people: [chuck-schumer]
 category: foreign-policy
-status: needs-review
-review_note: >
-  Still developing as government funding talks begin.
+status: verified
 summary: >
   After the midterms, Schumer said Congress is "going to end the war" in Iran and called the power of the
   purse "one of the ways of deterring a president," but as of Nov. 12 he had not said Democrats would use
@@ -28,8 +26,29 @@ context: >
   engaged in conversations around the amendment and how best to present it to the Democratic caucus"
   (The Washington Sun). Schumer had not publicly endorsed it or said Democrats would withhold votes for the
   stopgap without it. As of Dec. 7, Yahoo News reported, Schumer "hasn't taken a side" in the Democratic
-  dispute and had put the onus on Republicans to "come to the table" on a bipartisan deal.
+  dispute and had put the onus on Republicans to "come to the table" on a bipartisan deal. On Dec. 9 the
+  House passed a stopgap through March 19, 2027, 344-74, with no restrictions on the Iran war (Roll Call).
+  On Dec. 10 Schumer endorsed it on the Senate floor: "While far from perfect, the bipartisan funding bill
+  that overwhelmingly passed in the House yesterday is a viable solution to avert a shutdown just weeks
+  before our new majority takes office," adding, "The Senate should take it" (HNGN). HuffPost reported that
+  Senate Democrats "signaled willingness to vote for a funding bill without restrictions on the Iran war."
+  Duckworth said she would vote no but was "not asking my Democratic colleagues to do that" (HuffPost).
 sources:
+- title: Shutdown Drama Dissipates As Democrats Relent On Defunding Iran War
+  outlet: HuffPost
+  url: https://www.huffpost.com/entry/government-shutdown-senate-house-cr_n_6b1ae208e4b0043a1fe3e72e
+  date: 2026-12-10
+  type: article
+- title: Shutdown Nearly Averted as Schumer Backs House Stopgap
+  outlet: HNGN
+  url: https://www.hngn.com/articles/274104/20261210/shutdown-nearly-averted-schumer-backs-house-stopgap.htm
+  date: 2026-12-10
+  type: article
+- title: Shutdown risk ebbs as Senate turns to House-passed funding bill
+  outlet: Roll Call
+  url: https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill
+  date: 2026-12-10
+  type: article
 - title: With a government shutdown looming, Congress remains divided and Trump threatens to end foreign aid
   outlet: Yahoo News
   url: https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html

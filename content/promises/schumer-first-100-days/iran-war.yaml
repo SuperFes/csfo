@@ -15,7 +15,25 @@ benchmarks:
       offensive strikes that would still allow defensive strikes and protection of shipping in the Strait of Hormuz
       (The Hill). The tracker will record whether a measure cuts off funding for the war or only restricts new strikes.
     result: pending
-events: []
+events:
+  - date: 2026-12-10
+    kind: related
+    title: Schumer backs a stopgap with no Iran war limits
+    detail: >-
+      The House passed a stopgap through March 19, 2027, 344-74 on Dec. 9, with no restrictions on the Iran war.
+      Schumer called it "far from perfect" but "a viable solution to avert a shutdown" and said, "The Senate should
+      take it." Duckworth, who led the Iran talks with Kaine, said she would keep negotiating next year.
+    sources:
+      - title: Shutdown Nearly Averted as Schumer Backs House Stopgap
+        outlet: HNGN
+        url: https://www.hngn.com/articles/274104/20261210/shutdown-nearly-averted-schumer-backs-house-stopgap.htm
+        date: 2026-12-10
+        type: article
+      - title: Roll Call 343
+        outlet: Clerk of the U.S. House
+        url: https://clerk.house.gov/evs/2026/roll343.xml
+        date: 2026-12-09
+        type: vote
 sources:
   - title: Leader Schumer Floor Remarks Laying Out Senate Democrats' Sweeping Vision For The 120th Congress
     outlet: Senate Democrats

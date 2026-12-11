@@ -3,9 +3,7 @@ title: Jeffries says ending the Iran war doesn't mean cutting off its funding
 date: 2026-11-17
 people: [hakeem-jeffries]
 category: foreign-policy
-status: needs-review
-review_note: >
-  Still developing until the government funding deadline on Dec. 11.
+status: verified
 summary: >
   At The Atlantic Summit on Nov. 17, Jeffries said House Democrats will "move aggressively to end the
   reckless and costly war of choice in Iran right out of the gate" once they take the majority in January.
@@ -27,11 +25,23 @@ context: >
   DeLauro, the top House Democrat on Appropriations, said, "I think the American people would like to see
   the end of this war, the end of the funding for the war. I certainly would, but the defense bill in
   itself would not come up until next year" (The Washington Sun). Jeffries is the
-  House Democrats' nominee for speaker.
+  House Democrats' nominee for speaker. On Dec. 9 Jeffries voted yes on a stopgap funding the government
+  through March 19, 2027, which passed 344-74 with no restrictions on the Iran war (Roll Call 343; Roll
+  Call). Democrats split 160 yes and 50 no; Ocasio-Cortez voted no.
 statement: >
   "Well, no," Jeffries said when asked whether ending the war meant not funding operations in the Gulf. "It
   means a cessation of hostilities…. So that's what a war powers resolution is able to do, right?"
 sources:
+- title: Roll Call 343, on concurring in the Senate amendment to H.R. 1520 with an amendment
+  outlet: Clerk of the U.S. House
+  url: https://clerk.house.gov/evs/2026/roll343.xml
+  date: 2026-12-09
+  type: vote
+- title: Shutdown risk ebbs as Senate turns to House-passed funding bill
+  outlet: Roll Call
+  url: https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill
+  date: 2026-12-10
+  type: article
 - title: Jeffries, Who's Pledged to End Trump's War on Iran, Says "No" on Defunding It
   outlet: Truthout
   url: https://truthout.org/articles/jeffries-whos-pledged-to-end-trumps-war-on-iran-says-no-on-defunding-it/
