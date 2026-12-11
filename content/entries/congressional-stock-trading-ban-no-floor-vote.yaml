@@ -16,7 +16,11 @@ could_have: >
   a year-end must-pass bill as the former members requested.
 context: >
   The bill needed 60 votes and Republican leadership was not backing it; Roll Call wrote that lack of
-  leadership buy-in had repeatedly grounded the effort. The House had also not acted. On Dec. 7, 2026,
+  leadership buy-in had repeatedly grounded the effort. The House had also not acted. On Sept. 30, 2026,
+  every Democrat and independent, Schumer included, voted against advancing H.R. 7008, a House-passed
+  Republican package that paired a ban on buying new stocks with a photo-ID requirement for federal
+  elections; it failed 53-47 (Senate roll call 253). Schumer called it "a permission slip for corruption, not
+  a stock trading ban" because it let members keep, sell and buy stocks (Daily Wire). On Dec. 7, 2026,
   ahead of Democrats' new Senate majority, Schumer listed banning members of Congress and the president from
   trading individual stocks among his first-100-days "down payment bills" (NBC News). On Dec. 9, the House
   passed Rep. Bryan Steil's Stop Insider Trading Act 296-126 under suspension; Democrats who opposed it said
@@ -26,6 +30,16 @@ statement: >
   Roll Call reported that Schumer endorsed the idea in 2022 "but has said little publicly on the subject
   since"; his office did not respond to requests for comment on the markup or the floor-vote letter.
 sources:
+- title: "Roll Call Vote 119th Congress - 2nd Session, Vote 253: cloture on the motion to proceed to H.R. 7008"
+  outlet: U.S. Senate
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00253.htm
+  date: 2026-09-30
+  type: vote
+- title: Every Senate Democrat Votes Down Stock Trading Ban For Congress
+  outlet: Daily Wire
+  url: https://www.dailywire.com/news/every-senate-democrat-rejects-gops-stock-trading-package
+  date: 2026-10-01
+  type: article
 - title: Lawmaker stock-trading ban legislation advances in Senate
   outlet: Roll Call
   url: >-

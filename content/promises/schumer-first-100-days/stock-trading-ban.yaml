@@ -23,6 +23,24 @@ benchmarks:
       government officials" (AP).
     result: pending
 events:
+  - date: 2026-09-30
+    kind: related
+    title: Senate Democrats block a Republican stock-purchase ban paired with voter ID, 53-47
+    detail: >
+      H.R. 7008 would have barred members of Congress from buying new stocks while letting them keep existing ones,
+      and added a photo-ID requirement for federal elections. Every Democrat and independent, Schumer included, voted
+      against advancing it. Schumer called it "a permission slip for corruption, not a stock trading ban" (Daily Wire).
+    sources:
+      - title: "Roll Call Vote 119th Congress - 2nd Session, Vote 253"
+        outlet: U.S. Senate
+        url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00253.htm
+        date: 2026-09-30
+        type: vote
+      - title: Every Senate Democrat Votes Down Stock Trading Ban For Congress
+        outlet: Daily Wire
+        url: https://www.dailywire.com/news/every-senate-democrat-rejects-gops-stock-trading-package
+        date: 2026-10-01
+        type: article
   - date: 2026-12-09
     kind: related
     title: House passes the Republican Stop Insider Trading Act, 296-126
