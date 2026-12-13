@@ -34,6 +34,24 @@ events:
         url: https://clerk.house.gov/evs/2026/roll343.xml
         date: 2026-12-09
         type: vote
+  - date: 2026-12-11
+    kind: related
+    title: Senate passes the stopgap 82-14 after a vote on Iran war limits is blocked
+    detail: >-
+      Majority Whip John Barrasso objected to a floor vote on Duckworth's amendment to cut off funding for the Iran
+      war. The Senate then cleared the House stopgap 82-14 with no Iran limits. Schumer and 33 other Democrats voted
+      yes; 10 Democrats, including Duckworth and Kaine, voted no.
+    sources:
+      - title: "Roll Call Vote 305: Motion to Concur in the House Amendment to the Senate Amendment to H.R. 1520"
+        outlet: U.S. Senate
+        url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm
+        date: 2026-12-11
+        type: vote
+      - title: Defying voters, Congress fails to block Iran war funding
+        outlet: Responsible Statecraft
+        url: https://responsiblestatecraft.org/senate-iran-war-funding/
+        date: 2026-12-11
+        type: article
 sources:
   - title: Leader Schumer Floor Remarks Laying Out Senate Democrats' Sweeping Vision For The 120th Congress
     outlet: Senate Democrats
