@@ -25,11 +25,19 @@ context: >
   trading individual stocks among his first-100-days "down payment bills" (NBC News). On Dec. 9, the House
   passed Rep. Bryan Steil's Stop Insider Trading Act 296-126 under suspension; Democrats who opposed it said
   it let officials keep existing holdings, and Rep. Joe Morelle said, "In January, we will do a true
-  divestiture by all senior government officials" (AP).
+  divestiture by all senior government officials" (AP). On Dec. 10, Sen. Gary Peters (D-Mich.) blocked
+  Sen. Josh Hawley's request to pass his PELOSI Act because it left out the president and vice president, and
+  Sen. Thom Tillis (R-N.C.) blocked Peters' bipartisan HONEST Act (S. 1498), which covers them (Congressional
+  Record).
 statement: >
   Roll Call reported that Schumer endorsed the idea in 2022 "but has said little publicly on the subject
   since"; his office did not respond to requests for comment on the markup or the floor-vote letter.
 sources:
+- title: "Unanimous Consent Requests (Congressional Record, S6126-S6127)"
+  outlet: Congressional Record
+  url: https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6126.htm
+  date: 2026-12-10
+  type: primary
 - title: "Roll Call Vote 119th Congress - 2nd Session, Vote 253: cloture on the motion to proceed to H.R. 7008"
   outlet: U.S. Senate
   url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00253.htm

@@ -61,6 +61,21 @@ events:
         url: https://www.washingtontimes.com/news/2026/dec/9/house-approves-ban-stock-trading-leaders-three-branches-federal/
         date: 2026-12-09
         type: article
+  - date: 2026-12-10
+    kind: related
+    title: Senate blocks Hawley's stock-trading ban and Peters' broader bipartisan version
+    detail: >
+      Sen. Josh Hawley (R-Mo.) asked unanimous consent to pass his PELOSI Act (S. 5910), which would bar members of
+      Congress and their spouses from trading individual stocks. Sen. Gary Peters (D-Mich.) said he supports a ban
+      but objected because the bill does not cover the president and vice president, and asked instead to pass the
+      bipartisan HONEST Act (S. 1498), which also covers the president and vice president. Sen. Thom Tillis (R-N.C.)
+      objected to that, saying it "is not ready to come out of the oven." Neither bill passed.
+    sources:
+      - title: "Unanimous Consent Requests (Congressional Record, S6126-S6127)"
+        outlet: Congressional Record
+        url: https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6126.htm
+        date: 2026-12-10
+        type: primary
 sources:
   - title: Leader Schumer Floor Remarks Laying Out Senate Democrats' Sweeping Vision For The 120th Congress
     outlet: Senate Democrats
