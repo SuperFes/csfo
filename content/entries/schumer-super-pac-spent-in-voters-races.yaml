@@ -3,17 +3,13 @@ title: Schumer-aligned super PAC money paid for the races of the senators now de
 date: 2026-11-17
 people: [chuck-schumer]
 category: party-and-primaries
-status: needs-review
-review_note: >
-  Totals are our sum of WinSenate's 24- and 48-hour independent-expenditure reports to the FEC, covering
-  spending through Nov. 1; they match its regular reports through Oct. 14 to within 1%. Final post-election
-  reports are due Dec. 3.
+status: verified
 summary: >
   WinSenate, a super PAC that gets almost all of its money from the Schumer-aligned Senate Majority PAC
   (FactCheck.org, Semafor), spent $282.3 million on 11 Senate races this cycle, by our count of its FEC
-  reports. Democrats won all 11, and those winners now vote by secret ballot on whether Schumer stays
-  leader. The most went to Ohio ($87.4 million, Sherrod Brown), Iowa ($47.8 million, Josh Turek), Michigan
-  ($46.5 million, Abdul El-Sayed), Maine ($38.1 million, Troy Jackson), North Carolina ($21.7 million, Roy
+  reports through its final post-election report. Democrats won all 11, and those winners got a vote in the
+  Dec. 1 secret ballot that kept Schumer as leader, 38-12 over Sen. Chris Van Hollen (CBS News). The most went to Ohio ($87.4 million, Sherrod Brown), Iowa ($47.8 million, Josh Turek), Michigan
+  ($46.6 million, Abdul El-Sayed), Maine ($38.1 million, Troy Jackson), North Carolina ($21.7 million, Roy
   Cooper), New Hampshire ($18.9 million, Chris Pappas) and Kansas ($14.1 million, Adam Hamilton). AP
   reported that Schumer backed El-Sayed's and Peggy Flanagan's opponents in their primaries, "though he
   eventually put $67 million into El-Sayed's competitive race."
@@ -21,20 +17,30 @@ could_have: >
   Stay out of Democratic primaries, instead of backing the opponents of candidates who went on to win, as
   AP reported he did in Michigan and Minnesota.
 context: >
-  Of the seven biggest beneficiaries, only Brown has publicly backed Schumer. El-Sayed backs Van Hollen,
-  Jackson and Hamilton say they won't vote for Schumer, Turek is undecided, and Cooper and Pappas haven't
-  said. Van Hollen has said some senators won't back him publicly because of "an element of concern about
+  Before the vote, of the seven biggest beneficiaries, only Brown had publicly backed Schumer. El-Sayed
+  backed Van Hollen, Jackson and Hamilton said they wouldn't vote for Schumer, Turek was undecided, and
+  Cooper and Pappas hadn't said. Van Hollen said some senators won't back him publicly because of "an element of concern about
   political retaliation" (The Washington Sun). Most of the money, 88%, went to ads against Republicans,
   such as $78.3 million against Jon Husted in Ohio. Smaller amounts went to Alaska ($4.7 million), Mississippi
-  ($2.2 million), South Carolina ($752,332) and Texas ($180,150); WinSenate reported nothing in Minnesota or
+  ($2.2 million), South Carolina ($752,332) and Texas ($154,875); WinSenate reported nothing in Minnesota or
   Illinois. The totals leave out the DSCC, which also spent $12.3 million against Mike Rogers in Michigan,
   and other super PACs that took part of their money from Senate Majority PAC. Through Oct. 14, Senate
   Majority PAC had raised $354.4 million and moved $204.1 million to affiliated committees.
 sources:
+- title: "Jensen Huang's House testimony draws criticism; Schumer wins Senate leadership battle"
+  outlet: CBS News
+  url: https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/
+  date: 2026-12-01
+  type: article
+- title: WinSenate, 30-day post-general report (FEC Form 3X, filing 2059198)
+  outlet: Federal Election Commission
+  url: https://docquery.fec.gov/pdf/221/202612039955960221/202612039955960221.pdf
+  date: 2026-12-03
+  type: data
 - title: WinSenate, independent expenditures, 2025-26
   outlet: Federal Election Commission
   url: https://www.fec.gov/data/independent-expenditures/?committee_id=C00865444&cycle=2026
-  date: 2026-11-01
+  date: 2026-12-03
   type: data
 - title: WinSenate, committee financial summary, 2025-26
   outlet: Federal Election Commission
