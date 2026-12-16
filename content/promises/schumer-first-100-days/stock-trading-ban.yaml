@@ -43,6 +43,26 @@ events:
         type: article
   - date: 2026-12-09
     kind: related
+    title: House rejects Rep. Anna Paulina Luna's stock-trading bill, 242-177
+    detail: >
+      H.R. 11236 would have barred members of Congress, judges, the president, the vice president, senior executive
+      branch officials, and their spouses and dependents from buying stocks, crypto, commodities and futures, and from
+      event contracts such as prediction-market bets. Like the Steil bill, it let them keep what they already own and sell only with a waiver
+      and 7 to 14 days' public notice. It needed two-thirds under suspension of the rules. Democrats voted 86 yes and
+      123 no, Jeffries and Ocasio-Cortez among the no votes; Republicans voted 155 yes and 54 no.
+    sources:
+      - title: Roll Call 345, on suspending the rules and passing H.R. 11236
+        outlet: Clerk of the U.S. House
+        url: https://clerk.house.gov/evs/2026/roll345.xml
+        date: 2026-12-09
+        type: vote
+      - title: H.R. 11236, Banning Congressional, Presidential and Judicial Stock Trading Act (introduced text)
+        outlet: Congress.gov
+        url: https://www.congress.gov/119/bills/hr11236/BILLS-119hr11236ih.htm
+        date: 2026-12-04
+        type: bill
+  - date: 2026-12-09
+    kind: related
     title: House passes the Republican Stop Insider Trading Act, 296-126
     detail: >
       Rep. Bryan Steil's bill bars members of Congress, the president, the vice president and Supreme Court justices

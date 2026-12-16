@@ -23,7 +23,9 @@ context: >
   a stock trading ban" because it let members keep, sell and buy stocks (Daily Wire). On Dec. 7, 2026,
   ahead of Democrats' new Senate majority, Schumer listed banning members of Congress and the president from
   trading individual stocks among his first-100-days "down payment bills" (NBC News). On Dec. 9, the House
-  passed Rep. Bryan Steil's Stop Insider Trading Act 296-126 under suspension; Democrats who opposed it said
+  rejected Rep. Anna Paulina Luna's H.R. 11236 242-177, short of the two-thirds it needed; it banned new
+  purchases but let officials keep existing holdings, and 123 Democrats, including Jeffries, voted no (Roll
+  Call 345). The same day, the House passed Rep. Bryan Steil's Stop Insider Trading Act 296-126 under suspension; Democrats who opposed it said
   it let officials keep existing holdings, and Rep. Joe Morelle said, "In January, we will do a true
   divestiture by all senior government officials" (AP). On Dec. 10, Sen. Gary Peters (D-Mich.) blocked
   Sen. Josh Hawley's request to pass his PELOSI Act because it left out the president and vice president, and
@@ -77,6 +79,16 @@ sources:
   url: https://www.nbcnews.com/politics/congress/chuck-schumer-lays-legislative-agenda-ahead-democratic-control-senate-rcna613427
   date: 2026-12-07
   type: article
+- title: Roll Call 345, on suspending the rules and passing H.R. 11236
+  outlet: Clerk of the U.S. House
+  url: https://clerk.house.gov/evs/2026/roll345.xml
+  date: 2026-12-09
+  type: vote
+- title: H.R. 11236, Banning Congressional, Presidential and Judicial Stock Trading Act (introduced text)
+  outlet: Congress.gov
+  url: https://www.congress.gov/119/bills/hr11236/BILLS-119hr11236ih.htm
+  date: 2026-12-04
+  type: bill
 - title: House passes bill to curb stock trading by government officials
   outlet: Associated Press (via Spectrum News)
   url: https://spectrumlocalnews.com/us/snplus/politics/2026/12/10/house-vote-stock-trading-officials
