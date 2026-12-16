@@ -27,11 +27,24 @@ context: >
   itself would not come up until next year" (The Washington Sun). Jeffries is the
   House Democrats' nominee for speaker. On Dec. 9 Jeffries voted yes on a stopgap funding the government
   through March 19, 2027, which passed 344-74 with no restrictions on the Iran war (Roll Call 343; Roll
-  Call). Democrats split 160 yes and 50 no; Ocasio-Cortez voted no.
+  Call). Democrats split 160 yes and 50 no; Ocasio-Cortez voted no. On Dec. 10 Jeffries voted yes on Rep.
+  Thomas Massie's war powers resolution directing the president to remove U.S. forces from hostilities with
+  Iran (H.Con.Res. 126), which passed 213-208 with every voting Democrat and four Republicans in favor; it was
+  referred to the Senate Foreign Relations Committee (Roll Call 354).
 statement: >
   "Well, no," Jeffries said when asked whether ending the war meant not funding operations in the Gulf. "It
   means a cessation of hostilities…. So that's what a war powers resolution is able to do, right?"
 sources:
+- title: Roll Call 354, on agreeing to H.Con.Res. 126
+  outlet: Clerk of the U.S. House
+  url: https://clerk.house.gov/evs/2026/roll354.xml
+  date: 2026-12-10
+  type: vote
+- title: H.Con.Res. 126, directing the removal of U.S. Armed Forces from hostilities with Iran
+  outlet: Congress.gov
+  url: https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126
+  date: 2026-12-11
+  type: bill
 - title: Roll Call 343, on concurring in the Senate amendment to H.R. 1520 with an amendment
   outlet: Clerk of the U.S. House
   url: https://clerk.house.gov/evs/2026/roll343.xml

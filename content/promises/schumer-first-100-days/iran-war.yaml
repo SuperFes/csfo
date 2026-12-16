@@ -34,6 +34,24 @@ events:
         url: https://clerk.house.gov/evs/2026/roll343.xml
         date: 2026-12-09
         type: vote
+  - date: 2026-12-10
+    kind: related
+    title: House passes a war powers resolution to end the Iran war, 213-208
+    detail: >-
+      Rep. Thomas Massie's H.Con.Res. 126 directs the president to remove U.S. forces from hostilities with Iran.
+      Democrats voted 209-0 for it, joined by Republicans Massie, Warren Davidson, Brian Fitzpatrick and Nancy Mace.
+      On Dec. 11 it was referred to the Senate Foreign Relations Committee, where it remains.
+    sources:
+      - title: Roll Call 354, on agreeing to H.Con.Res. 126
+        outlet: Clerk of the U.S. House
+        url: https://clerk.house.gov/evs/2026/roll354.xml
+        date: 2026-12-10
+        type: vote
+      - title: H.Con.Res. 126, directing the removal of U.S. Armed Forces from hostilities with Iran
+        outlet: Congress.gov
+        url: https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126
+        date: 2026-12-11
+        type: bill
   - date: 2026-12-11
     kind: related
     title: Senate passes the stopgap 82-14 after a vote on Iran war limits is blocked
