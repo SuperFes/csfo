@@ -30,11 +30,29 @@ context: >
   Call). Democrats split 160 yes and 50 no; Ocasio-Cortez voted no. On Dec. 10 Jeffries voted yes on Rep.
   Thomas Massie's war powers resolution directing the president to remove U.S. forces from hostilities with
   Iran (H.Con.Res. 126), which passed 213-208 with every voting Democrat and four Republicans in favor; it was
-  referred to the Senate Foreign Relations Committee (Roll Call 354).
+  referred to the Senate Foreign Relations Committee (Roll Call 354). House Democrats, Jeffries included,
+  then voted three times against the annual defense bill because it lacked Iran war limits: procedural votes
+  failed 197-224 on Dec. 10 and 212-216 on Dec. 15, and the bill failed 205-216 on Dec. 16 (Roll Calls 351,
+  359, 366; Gulf News; Raw Story).
 statement: >
   "Well, no," Jeffries said when asked whether ending the war meant not funding operations in the Gulf. "It
   means a cessation of hostilities…. So that's what a war powers resolution is able to do, right?"
 sources:
+- title: Roll Call 366, on H.R. 11244
+  outlet: Clerk of the U.S. House
+  url: https://clerk.house.gov/evs/2026/roll366.xml
+  date: 2026-12-16
+  type: vote
+- title: US House blocks $1.15 trillion defence bill amid dispute over Trump's Iran war
+  outlet: Gulf News (AFP)
+  url: https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606
+  date: 2026-12-11
+  type: article
+- title: "'Embarrassing defeat': GOP's last-ditch effort to pass major bill crashes and burns"
+  outlet: Raw Story
+  url: https://www.rawstory.com/house-gop-2678742654/
+  date: 2026-12-15
+  type: article
 - title: Roll Call 354, on agreeing to H.Con.Res. 126
   outlet: Clerk of the U.S. House
   url: https://clerk.house.gov/evs/2026/roll354.xml
