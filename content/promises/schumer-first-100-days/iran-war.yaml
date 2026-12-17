@@ -16,6 +16,25 @@ benchmarks:
       (The Hill). The tracker will record whether a measure cuts off funding for the war or only restricts new strikes.
     result: pending
 events:
+  - date: 2026-12-09
+    kind: related
+    title: Senate Democrats block a year-end package that lacked Iran war limits, 45-50
+    detail: >-
+      Majority Leader John Thune moved to take up a package carrying a stopgap, two spending bills, the annual
+      defense bill and a farm bill (using H.R. 2913 as the vehicle). He said language fencing off defense money
+      from offensive use in Iran "is not in this bill yet" but offered to negotiate it once the Senate took the
+      bill up. Every voting Democrat and independent, Schumer included, and six Republicans voted no.
+    sources:
+      - title: "Roll Call Vote 300: Motion to Invoke Cloture on the Motion to Proceed to H.R. 2913"
+        outlet: U.S. Senate
+        url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.htm
+        date: 2026-12-09
+        type: vote
+      - title: Congressional Record, Dec. 9, 2026, S6088-S6089 (Government Funding)
+        outlet: Government Publishing Office
+        url: https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgS6088-3.htm
+        date: 2026-12-09
+        type: primary
   - date: 2026-12-10
     kind: related
     title: Schumer backs a stopgap with no Iran war limits
@@ -68,6 +87,36 @@ events:
       - title: Defying voters, Congress fails to block Iran war funding
         outlet: Responsible Statecraft
         url: https://responsiblestatecraft.org/senate-iran-war-funding/
+        date: 2026-12-11
+        type: article
+  - date: 2026-12-16
+    kind: related
+    title: House defense bill fails a third time as Democrats hold out for Iran war limits
+    detail: >-
+      The annual defense bill (H.R. 11244) lacked restrictions on the Iran war. Procedural votes to bring it up
+      failed 197-224 on Dec. 10 and 212-216 on Dec. 15, with every voting Democrat opposed. On Dec. 16 it failed
+      205-216 under a fast-track vote needing two-thirds; Democrats voted 4-201. Rep. Adam Smith, the top
+      Democrat on Armed Services, said, "At a minimum, meaningful language to end Trump's war of choice with
+      Iran must be included." The bill now falls to the new Congress.
+    sources:
+      - title: Roll Call 366, on H.R. 11244
+        outlet: Clerk of the U.S. House
+        url: https://clerk.house.gov/evs/2026/roll366.xml
+        date: 2026-12-16
+        type: vote
+      - title: Roll Call 359, on H.Res. 1699
+        outlet: Clerk of the U.S. House
+        url: https://clerk.house.gov/evs/2026/roll359.xml
+        date: 2026-12-15
+        type: vote
+      - title: Roll Call 351, on H.Res. 1691
+        outlet: Clerk of the U.S. House
+        url: https://clerk.house.gov/evs/2026/roll351.xml
+        date: 2026-12-10
+        type: vote
+      - title: US House blocks $1.15 trillion defence bill amid dispute over Trump's Iran war
+        outlet: Gulf News (AFP)
+        url: https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606
         date: 2026-12-11
         type: article
 sources:

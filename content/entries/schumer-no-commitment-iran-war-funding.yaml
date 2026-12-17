@@ -26,8 +26,10 @@ context: >
   engaged in conversations around the amendment and how best to present it to the Democratic caucus"
   (The Washington Sun). Schumer had not publicly endorsed it or said Democrats would withhold votes for the
   stopgap without it. As of Dec. 7, Yahoo News reported, Schumer "hasn't taken a side" in the Democratic
-  dispute and had put the onus on Republicans to "come to the table" on a bipartisan deal. On Dec. 9 the
-  House passed a stopgap through March 19, 2027, 344-74, with no restrictions on the Iran war (Roll Call).
+  dispute and had put the onus on Republicans to "come to the table" on a bipartisan deal. On Dec. 9
+  Schumer and every other voting Democrat and independent blocked Majority Leader John Thune's year-end package, 45-50; Thune
+  said Iran language "is not in this bill yet" but offered to negotiate it (Senate roll call 300;
+  Congressional Record). The same day the House passed a stopgap through March 19, 2027, 344-74, with no restrictions on the Iran war (Roll Call).
   On Dec. 10 Schumer endorsed it on the Senate floor: "While far from perfect, the bipartisan funding bill
   that overwhelmingly passed in the House yesterday is a viable solution to avert a shutdown just weeks
   before our new majority takes office," adding, "The Senate should take it" (HNGN). HuffPost reported that
@@ -37,6 +39,16 @@ context: >
   Statecraft), and the Senate cleared the stopgap 82-14 with no Iran war limits. Schumer and 33 other Democrats
   voted yes; 10 Democrats voted no, including Duckworth, Kaine, Van Hollen, Markey and Booker (Senate roll call 305).
 sources:
+- title: "Roll Call Vote 300: Motion to Invoke Cloture on the Motion to Proceed to H.R. 2913"
+  outlet: U.S. Senate
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.htm
+  date: 2026-12-09
+  type: vote
+- title: Congressional Record, Dec. 9, 2026, S6088-S6089 (Government Funding)
+  outlet: Government Publishing Office
+  url: https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgS6088-3.htm
+  date: 2026-12-09
+  type: primary
 - title: "Roll Call Vote 305: Motion to Concur in the House Amendment to the Senate Amendment to H.R. 1520"
   outlet: U.S. Senate
   url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm
