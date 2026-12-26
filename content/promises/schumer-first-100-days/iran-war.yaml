@@ -119,6 +119,38 @@ events:
         url: https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606
         date: 2026-12-11
         type: article
+  - date: 2026-12-20
+    kind: related
+    title: Senate Democrats block the defense bill after Trump rejects Iran war limits, 56-42
+    detail: >-
+      Republicans moved to take up the Senate defense bill (S. 4784) without restrictions on the Iran war.
+      Sen. Jeanne Shaheen said a bipartisan group had spent a month negotiating language to stop funding
+      offensive operations in Iran and "President Trump rejected that language." Armed Services Chairman Roger
+      Wicker said Iran limits belong on an appropriations bill. The motion failed 56-42, four short of 60;
+      Schumer and 41 other Democrats and independents voted no, while Shaheen, Jack Reed, Sheldon Whitehouse,
+      John Fetterman and Angus King voted yes. With the House version also dead, Congress failed to pass a
+      defense policy bill for the first time in 65 years, and the work restarts in the new Congress.
+    sources:
+      - title: "Roll Call Vote 340: Motion to Invoke Cloture on the Motion to Proceed to S. 4784, Upon Reconsideration"
+        outlet: U.S. Senate
+        url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm
+        date: 2026-12-20
+        type: vote
+      - title: Congressional Record, Dec. 18, 2026, S6716-S6717 (Shaheen)
+        outlet: Government Publishing Office
+        url: https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6716.htm
+        date: 2026-12-18
+        type: primary
+      - title: Congressional Record, Dec. 18, 2026, S6710-S6712 (Wicker)
+        outlet: Government Publishing Office
+        url: https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6710-3.htm
+        date: 2026-12-18
+        type: primary
+      - title: Defense bill fails in Senate for first time in 65 years
+        outlet: The National News Desk (via ABC 33/40)
+        url: https://abc3340.com/news/nation-world/defense-bill-fails-in-senate-for-first-time-in-65-years
+        date: 2026-12-20
+        type: article
 sources:
   - title: Leader Schumer Floor Remarks Laying Out Senate Democrats' Sweeping Vision For The 120th Congress
     outlet: Senate Democrats
