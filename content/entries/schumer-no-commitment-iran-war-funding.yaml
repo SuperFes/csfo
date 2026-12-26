@@ -36,9 +36,31 @@ context: >
   Senate Democrats "signaled willingness to vote for a funding bill without restrictions on the Iran war."
   Duckworth said she would vote no but was "not asking my Democratic colleagues to do that" (HuffPost).
   On Dec. 11 Majority Whip John Barrasso blocked a floor vote on Duckworth's defunding amendment (Responsible
-  Statecraft), and the Senate cleared the stopgap 82-14 with no Iran war limits. Schumer and 33 other Democrats
-  voted yes; 10 Democrats voted no, including Duckworth, Kaine, Van Hollen, Markey and Booker (Senate roll call 305).
+  Statecraft). Before the vote Schumer said Republicans "refuse to allow the vote to be in order" and promised,
+  "if Republicans refuse to allow us to take this vote, our new majority will move quickly after January 3rd and
+  use every tool at our disposal to stop Trump's blunder in Iran" (Senate Democrats). The Senate then cleared the
+  stopgap 82-14 with no Iran war limits. Schumer and 33 other Democrats voted yes; 10 Democrats voted no,
+  including Duckworth, Kaine, Van Hollen, Markey and Booker (Senate roll call 305). On Dec. 20 Schumer and 41
+  other Democrats and independents blocked the Senate defense bill (S. 4784), 56-42; Sen. Jeanne Shaheen said on
+  the floor that a bipartisan group had negotiated language to stop funding offensive operations in Iran and
+  "President Trump rejected that language." Shaheen, Jack Reed, Sheldon Whitehouse, John Fetterman and Angus
+  King voted to advance it (Senate roll call 340; Congressional Record).
 sources:
+- title: "Roll Call Vote 340: Motion to Invoke Cloture on the Motion to Proceed to S. 4784, Upon Reconsideration"
+  outlet: U.S. Senate
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm
+  date: 2026-12-20
+  type: vote
+- title: Congressional Record, Dec. 18, 2026, S6716-S6717 (National Defense Authorization Act)
+  outlet: Government Publishing Office
+  url: https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6716.htm
+  date: 2026-12-18
+  type: primary
+- title: Leader Schumer Floor Remarks Calling On Senate Republicans To Work With Democrats To Pass Government Funding And Allow A Vote On Ending Funding For The Iran War
+  outlet: Senate Democrats
+  url: https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-floor-remarks-calling-on-senate-republicans-to-work-with-democrats-to-pass-government-funding-and-allow-a-vote-on-ending-funding-for-the-iran-war
+  date: 2026-12-11
+  type: primary
 - title: "Roll Call Vote 300: Motion to Invoke Cloture on the Motion to Proceed to H.R. 2913"
   outlet: U.S. Senate
   url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.htm
